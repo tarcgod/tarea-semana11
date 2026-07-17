@@ -1,0 +1,7 @@
+El login en una aplicación es la puerta de acceso que permite identificar de forma única a un usuario antes de concederle
+permisos en el sistema. Es fundamental proteger ciertas rutas porque manejan información privada, registros internos o
+acciones críticas (como modificar un reporte vial) que no deben estar al alcance de cualquier visitante sin autorización.
+Al restringir estas vistas, nos aseguramos de que solo las personas con los roles correctos puedan interactuar con esos 
+datos. Por lo tanto, bajo ninguna circunstancia se debe exponer públicamente información confidencial como contraseñas,
+documentos de identidad, números telefónicos, direcciones, tokens de sesión o claves de API que pongan en riesgo la privacidad
+de la comunidad.

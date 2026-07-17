@@ -1,0 +1,15 @@
+La interfaz de la plataforma contaría con un diseño limpio y adaptado para móviles y computadores, estructurado en las siguientes secciones clave:
+
+1. Formulario para crear un reporte (causa):
+Un espacio sencillo e intuitivo donde el ciudadano puede registrar un daño vial. Contiene un campo de texto para describir el problema (por ejemplo, "Hueco profundo en la avenida principal"), un botón para subir la foto de la evidencia y un mapa interactivo para marcar la ubicación GPS exacta con un solo toque.
+
+2. Vista de reportes disponibles (causas):
+Un listado visual o mapa interactivo donde se muestran todos los daños viales reportados por los vecinos. Cada tarjeta de reporte muestra la foto del daño, su descripción, la ubicación de referencia y el estado actual (pendiente, en proceso o solucionado) para que la comunidad esté siempre al tanto de lo que pasa en su entorno.
+
+3. Botón para apoyar un reporte:
+Cada reporte en el listado incluye un botón de acción claro (como un ícono de "votar", "apoyar" o un pulgar arriba). Al presionarlo, el usuario suma su respaldo para demostrar que ese daño vial también le afecta y que debe ser solucionado con prioridad.
+
+4. Contador de apoyos:
+Al lado de cada botón de apoyo, se muestra un contador numérico en tiempo real (por ejemplo, "15 apoyos"). Esto permite identificar visualmente cuáles son las problemáticas viales más críticas y urgentes según la misma comunidad.
+
+Toda la interfaz estará diseñada de forma clara y accesible para que cualquier vecino pueda usarla sin complicaciones, asegurando en todo momento que no se exponga ninguna información privada o datos de contacto de las personas que realizan los reportes.

@@ -1,0 +1,24 @@
+Entidad: Reporte
+
+Campos principales:
+- id (identificador único del reporte)
+- descripcion (detalle del daño o hueco en la vía)
+- foto_url (enlace a la imagen tomada por el ciudadano)
+- coordenadas_gps (latitud y longitud del daño vial)
+- estado (pendiente, en proceso, solucionado)
+- fecha_creacion (fecha y hora del registro)
+
+Propósito:
+Almacenar la información detallada y la ubicación geográfica de los daños viales reportados por los ciudadanos para poder mostrarlos en el mapa y gestionar su solución.
+
+
+Entidad: Apoyo
+
+Campos principales:
+- id (identificador único del apoyo)
+- reporte_id (vínculo con el ID del reporte que se está apoyando)
+- usuario_id (identificador del ciudadano que apoya)
+- fecha (fecha y hora en la que se registró el apoyo)
+
+Propósito:
+Registrar las firmas o votos de respaldo que la comunidad otorga a un reporte específico, lo cual permite priorizar de manera democrática las obras viales más urgentes.

@@ -1,0 +1,8 @@
+Una plataforma de participación ciudadana necesita estos tres pilares para garantizar un entorno confiable, ordenado y seguro
+para todos. En primer lugar, la base de datos es indispensable porque permite organizar, almacenar y consultar de manera 
+estructurada los reportes viales y los apoyos de la comunidad en tiempo real. En segundo lugar, la autenticación de usuarios
+es clave para validar la identidad de quienes participan, evitando cuentas falsas, spam o sabotajes que resten credibilidad
+a las iniciativas vecinales. Por último, la protección de la información es un deber ético y legal que resguarda la privacidad 
+de los ciudadanos frente a posibles represalias o filtraciones de datos sensibles. Sin seguridad y control de acceso, las personas
+no tendrían la confianza suficiente para denunciar los problemas de su entorno. Es esta sólida combinación tecnológica la que 
+transforma una simple herramienta digital en un canal serio, transparente y verdaderamente democrático para la veeduría pública.
